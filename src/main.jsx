@@ -13,6 +13,8 @@ const categories = [
   "Kids",
 ];
 
+const imagePath = (filename) => `${import.meta.env.BASE_URL}images/${filename}`;
+
 const products = [
   {
     id: 1,
@@ -22,7 +24,7 @@ const products = [
     location: "Alberta Arts",
     distance: "1.2 mi",
     category: "Furniture",
-    image: "/images/armchair.jpg",
+    image: imagePath("armchair.jpg"),
     alt: "Mustard velvet armchair",
   },
   {
@@ -33,7 +35,7 @@ const products = [
     location: "Sellwood",
     distance: "3.4 mi",
     category: "Sports",
-    image: "/images/road-bike.jpg",
+    image: imagePath("road-bike.jpg"),
     alt: "Classic steel road bicycle",
   },
   {
@@ -44,7 +46,7 @@ const products = [
     location: "Mississippi",
     distance: "2.1 mi",
     category: "Cameras",
-    image: "/images/film-camera.jpg",
+    image: imagePath("film-camera.jpg"),
     alt: "Vintage film camera and lens",
   },
   {
@@ -55,7 +57,7 @@ const products = [
     location: "Hawthorne",
     distance: "4.0 mi",
     category: "Clothing",
-    image: "/images/denim-jacket.jpg",
+    image: imagePath("denim-jacket.jpg"),
     alt: "Blue vintage denim jacket",
   },
   {
@@ -66,7 +68,7 @@ const products = [
     location: "Kenton",
     distance: "5.2 mi",
     category: "Furniture",
-    image: "/images/table-lamp.jpg",
+    image: imagePath("table-lamp.jpg"),
     alt: "Ceramic table lamp on a wooden sideboard",
   },
   {
@@ -77,7 +79,7 @@ const products = [
     location: "Foster-Powell",
     distance: "3.8 mi",
     category: "Books",
-    image: "/images/novels.jpg",
+    image: imagePath("novels.jpg"),
     alt: "A stack of classic hardback novels",
   },
   {
@@ -88,7 +90,7 @@ const products = [
     location: "St. Johns",
     distance: "6.1 mi",
     category: "Furniture",
-    image: "/images/side-table.jpg",
+    image: imagePath("side-table.jpg"),
     alt: "Simple solid wood side table",
   },
   {
@@ -99,7 +101,7 @@ const products = [
     location: "Division",
     distance: "2.7 mi",
     category: "Electronics",
-    image: "/images/turntable.jpg",
+    image: imagePath("turntable.jpg"),
     alt: "Wooden vintage turntable and vinyl record",
   },
 ];
@@ -384,7 +386,7 @@ function App() {
             <div className="social-proof">
               <div className="avatar-stack" aria-hidden="true">
                 {["neighbour-1.jpg", "neighbour-2.jpg", "neighbour-3.jpg", "neighbour-4.jpg"].map((image) => (
-                  <img key={image} src={`/images/${image}`} alt="" />
+                  <img key={image} src={imagePath(image)} alt="" />
                 ))}
               </div>
               <p><span className="rating"><Icon name="star" size={14} fill="currentColor" /> 4.9</span> · Loved by 80,000 local neighbours</p>
@@ -393,7 +395,7 @@ function App() {
           <div className="hero-visual reveal">
             <img
               className="hero-image"
-              src="/images/living-room.jpg"
+              src={imagePath("living-room.jpg")}
               alt="A sunlit, welcoming living room furnished with pre-loved pieces"
             />
             <div className="sold-card">

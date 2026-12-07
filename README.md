@@ -40,6 +40,10 @@ npm run dev
 
 Open the local URL printed by Vite (usually `http://localhost:5173`).
 
+## Deploying to GitHub Pages
+
+The GitHub Actions workflow builds the app and deploys it to the repository's Pages site whenever changes are pushed to `main`. In the repository settings, open **Pages** and select **GitHub Actions** as the build and deployment source. The Vite base path is configured for this repository's `/SeconedStory/` project URL.
+
 ## Scripts
 
 | Command | Description |
